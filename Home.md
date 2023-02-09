@@ -7,5 +7,4 @@
 - Todo en conjunto más un 'plus' sería lo que se mandaría al evento.
 
 
-
 ![Imagen](https://github.com/Leandroglez39/FlyCircuitImages/blob/main/20230209_120442.jpg)
