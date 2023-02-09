@@ -8,4 +8,4 @@
 
 
 
-![Imagen](https://drive.google.com/file/d/1btdvZ_Pn7a8NhZ9uHYhxo61HeFHbS4l9/view)
+![Imagen](https://drive.google.com/file/d/1btdvZ_Pn7a8NhZ9uHYhxo61HeFHbS4l9)
