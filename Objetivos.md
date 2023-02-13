@@ -7,4 +7,5 @@
 4. [ ] Implementar Within-community strength. [Paper](https://www.nature.com/articles/nature03288)
 5. [ ] Implementar Participation coefficient. [Paper](https://www.nature.com/articles/nature03288)
 6. [ ] Discutir/Implementar la detección de Loops.
+7. [ ] Estudiar/Discutir sobre distribuciones de grados y pesos.
 ***
