@@ -8,4 +8,6 @@
 5. [ ] Implementar Participation coefficient. [Paper](https://www.nature.com/articles/nature03288)
 6. [ ] Discutir/Implementar la detección de Loops.
 7. [ ] Estudiar/Discutir sobre distribuciones de grados y pesos.
+8. [ ] Revisar los artículos del estado del arte para identificar ´ideas´
+ que puedas ser aplicadas al FlyCircuit Graph.
 ***
