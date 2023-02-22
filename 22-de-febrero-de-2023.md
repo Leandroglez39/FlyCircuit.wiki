@@ -1,6 +1,6 @@
 # Meet 22 de febrero 2023
 
-### Integrantes
+## Integrantes
 * Ruben
 * Horacio
 * Leandro
