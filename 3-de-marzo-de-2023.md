@@ -6,9 +6,9 @@
 * Leandro
 
 ## Task
-1. Análsis del 20% del degree.
-2. Análsis del 20% del weight.
-3. Intersección entre 1 y 2.
+1.[x] Análsis del 20% del degree.
+2.[x] Análsis del 20% del weight.
+3.[x] Intersección entre 1 y 2.
 4. Correr algoritmos.
 5. Análisis entre 3 y 4. (Overview)
 6. Análisis de las comunidades extremos.
