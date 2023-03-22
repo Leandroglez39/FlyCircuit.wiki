@@ -6,7 +6,8 @@
 * Leandro
 
 # Task
-
+1. [ ] Generar *.csv* del graph atributado.
+2. [ ] Generar *.csv* de las edges del graph atributado.
 
 ![Imagen](https://github.com/Leandroglez39/FlyCircuitImages/blob/main/20230322_120122.jpg)
 
